@@ -37,7 +37,8 @@
 |---|---|
 | ✍️ [**GPT-2 Spanish Poetry Generator**](https://github.com/LuisGuillen03/GPT-2_Spanish_Poem_Generation) | Two Spanish GPT-2 models (title + poem) fine-tuned for a university NLP course in 2022 and published on [Hugging Face](https://huggingface.co/GuillenLuis03). |
 | 💬 [**Operations Analysis Chat**](https://github.com/LuisGuillen03/Operations-Analysis-Chat) | Conversational analytics for operations teams: Gemini understands the question, a deterministic analytics layer computes the answer. |
-| 🐝 [**CLPSO Optimizer**](https://github.com/LuisGuillen03/CLPSO-Optimizer) | C++ Comprehensive Learning Particle Swarm Optimization with chaotic maps, from my research on combinatorial global optimization (Springer, 2024). |
+| 🐝 [**CLPSO Optimizer**](https://github.com/LuisGuillen03/CLPSO-Optimizer) | C++ Comprehensive Learning Particle Swarm Optimization with CEC benchmark functions and a Windows Forms interface; related to my Springer 2024 paper on PSO with chaotic maps. |
+| 🌌 [**Multi-Verse Optimizer**](https://github.com/LuisGuillen03/Multiverse-Optimizer) | C++ implementation of the Multi-Verse Optimizer metaheuristic (white holes, black holes and wormholes) with 12 benchmark functions. |
 | 👜 [**Image Classification · Transfer Learning**](https://github.com/LuisGuillen03/IMG-Classification---Transfer-Learning) | Luxury handbag brand classification: VGG16/VGG19 transfer learning compared with a CNN and SVM baselines. |
 
 ## 🧰 Stack
