@@ -4,11 +4,11 @@
 
 # Hi, I'm Luis 👋
 
-**AI Engineer in Mexico City.** I design and build AI agents that run in production and drive business outcomes.
+**AI Engineer · CDMX, México.** I design and build AI agents that run in production and drive business outcomes.
 
 <a href="https://www.linkedin.com/in/luis-alejandro-guillen-alvarez/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://huggingface.co/GuillenLuis03"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
-<img src="https://img.shields.io/badge/Mexico%20City-1f2a44?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Mexico City" />
+<img src="https://img.shields.io/badge/CDMX%2C%20M%C3%A9xico-1f2a44?style=for-the-badge&logo=googlemaps&logoColor=white" alt="CDMX, México" />
 
 </div>
 
