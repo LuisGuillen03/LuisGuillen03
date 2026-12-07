@@ -16,16 +16,13 @@
 
 ## 🧭 My path with language models
 
-```text
-2022  ──  Fine-tuned Spanish GPT-2 models to write poetry, a few weeks before ChatGPT launched
-  │
-  ├──  Text-to-SQL and the first RAG systems, while the tooling was still emerging
-  ├──  Multimodal LLMs for document understanding
-  ├──  Multi-agent systems in production
-  │
-Today ──  AI-native development: coding agents that plan, build and review software
-          inside an engineering harness
-```
+| | |
+|---|---|
+| ✍️ **2022** | Fine-tuned Spanish GPT-2 models to write poetry, a few weeks before ChatGPT launched |
+| 🔎 | Text-to-SQL and the first RAG systems, while the tooling was still emerging |
+| 📄 | Multimodal LLMs for document understanding |
+| 🤖 | Multi-agent systems in production |
+| ⚙️ **Today** | AI-native development: coding agents that plan, build and review software inside an engineering harness |
 
 ## 🛠️ What I work on
 
